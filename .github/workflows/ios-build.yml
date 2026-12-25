@@ -36,7 +36,8 @@ jobs:
       - name: Errores de compilación
         if: failure()
         working-directory: ios
-        run: grep -E "error:|warning: .*(Sendable|deprecated)" build.log | sort -u | head -80 || true
+        run: |
+          grep -E "error:" build.log | sort -u | head -80 || true
 
       - name: Empaquetar IPA
         run: |
