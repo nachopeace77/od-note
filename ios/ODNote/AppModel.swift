@@ -347,8 +347,8 @@ final class AppModel {
         struct Backup: Encodable { let app: String; let fecha: String; let tareas: [ODTask] }
         let enc = JSONEncoder()
         enc.outputFormatting = [.prettyPrinted, .sortedKeys]
-        guard let data = try? enc.encode(Backup(app: "Unity Note", fecha: ODDate.isoNow(), tareas: allTasks)) else { return nil }
-        let url = FileManager.default.temporaryDirectory.appendingPathComponent("unity-note-copia-\(ODDate.string(from: .now)).json")
+        guard let data = try? enc.encode(Backup(app: "OD Note", fecha: ODDate.isoNow(), tareas: allTasks)) else { return nil }
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent("od-note-copia-\(ODDate.string(from: .now)).json")
         try? data.write(to: url)
         return url
     }

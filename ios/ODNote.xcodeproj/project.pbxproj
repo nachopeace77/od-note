@@ -315,7 +315,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/ODNote-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Unity Note";
+				INFOPLIST_KEY_CFBundleDisplayName = "OD Note";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -341,7 +341,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/ODNote-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Unity Note";
+				INFOPLIST_KEY_CFBundleDisplayName = "OD Note";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -364,7 +364,7 @@
 				CODE_SIGN_ENTITLEMENTS = Config/ODNoteWidget.entitlements;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/ODNoteWidget-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Unity Note";
+				INFOPLIST_KEY_CFBundleDisplayName = "OD Note";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -383,7 +383,7 @@
 				CODE_SIGN_ENTITLEMENTS = Config/ODNoteWidget.entitlements;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/ODNoteWidget-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "Unity Note";
+				INFOPLIST_KEY_CFBundleDisplayName = "OD Note";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

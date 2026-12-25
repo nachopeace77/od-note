@@ -5,7 +5,7 @@ import WidgetKit
 /// Lo que pasa al tocar el cuadrito en el widget: marca la tarea como hecha sin abrir la app.
 struct ToggleTaskIntent: AppIntent {
     static var title: LocalizedStringResource = "Marcar tarea hecha"
-    static var description = IntentDescription("Marca una nota de Unity Note como hecha.")
+    static var description = IntentDescription("Marca una nota de OD Note como hecha.")
     static var isDiscoverable: Bool = false
 
     @Parameter(title: "Tarea")

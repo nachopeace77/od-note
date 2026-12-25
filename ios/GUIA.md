@@ -1,4 +1,4 @@
-# Unity Note para iPhone y iPad — guía paso a paso
+# OD Note para iPhone y iPad — guía paso a paso
 
 Esta guía es para alguien que nunca ha usado Xcode. Sigue los pasos en orden. Tómalo con calma: la primera vez tarda unos 30–45 minutos, y después instalar de nuevo tarda un minuto.
 
@@ -90,7 +90,7 @@ Significa que el nombre interno de la app ya lo usa otra persona. Se cambia en *
    - iPhone: **Ajustes → General → VPN y gestión de dispositivos** → toca tu Apple ID → **Confiar**.
    - Vuelve a pulsar **▶** en Xcode.
 
-Cuando termine, la app **Unity Note** se abre sola en el iPhone.
+Cuando termine, la app **OD Note** se abre sola en el iPhone.
 
 ## Paso 8 — Usar la app
 
@@ -109,7 +109,7 @@ Cuando termine, la app **Unity Note** se abre sola en el iPhone.
 
 1. En la pantalla de inicio del iPhone, mantén pulsado un espacio vacío hasta que los iconos tiemblen.
 2. Toca **Editar** (arriba a la izquierda) → **Agregar widget**.
-3. Busca **Unity Note**.
+3. Busca **OD Note**.
 4. Elige el tamaño **mediano** (3 notas) o **grande** (7 notas) → **Agregar widget** → **OK**.
 
 Toca el **cuadrito** de una nota en el widget y se marca hecha **sin abrir la app**. Toca cualquier otro lugar del widget para abrir la app.
@@ -164,9 +164,9 @@ El código no cambia: solo eliges tu equipo de pago en **Team** en vez de "Perso
 | "Untrusted Developer" en el iPhone | Paso 7, punto 4. |
 | "Could not launch… unable to install" tras 7 días | La firma caducó: pulsa **▶** de nuevo. |
 | Error al descargar paquetes ("Package resolution failed") | Menú **File → Packages → Reset Package Caches** y espera. Revisa la conexión a internet. |
-| El widget dice "Abre Unity Note e inicia sesión" | Abre la app e inicia sesión. Si ya lo hiciste, revisa que el **App Group** esté marcado en los dos targets (paso 5). |
+| El widget dice "Abre OD Note e inicia sesión" | Abre la app e inicia sesión. Si ya lo hiciste, revisa que el **App Group** esté marcado en los dos targets (paso 5). |
 | El widget no muestra la foto o el logo | Abre la app una vez para que descargue las imágenes. Los logos en formato **SVG** no se pueden mostrar en iOS: sube el logo en **PNG**. |
-| No llegan avisos | iPhone: **Ajustes → Unity Note → Notificaciones** activadas; y en la app, ajustes → **Avisos de entrega** activado. |
+| No llegan avisos | iPhone: **Ajustes → OD Note → Notificaciones** activadas; y en la app, ajustes → **Avisos de entrega** activado. |
 | Error de compilación en rojo | Copia el texto del error (clic derecho → Copy) y pásamelo. |
 
 ## Seguridad
