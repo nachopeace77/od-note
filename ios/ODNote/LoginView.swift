@@ -15,7 +15,7 @@ struct LoginView: View {
             BackgroundView(image: nil, dim: 0.45)
             ScrollView {
                 VStack(alignment: .leading, spacing: 12) {
-                    Text("OD Note").font(Theme.font(44, .semibold))
+                    Text("Unity Note").font(Theme.font(44, .semibold))
                     Text("Inicia sesión para ver tu agenda en todos tus dispositivos.")
                         .font(Theme.font(17))
                         .foregroundStyle(Theme.dim)

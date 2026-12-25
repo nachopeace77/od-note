@@ -15,7 +15,7 @@ struct ODNoteWidget: Widget {
         StaticConfiguration(kind: AppConfig.widgetKind, provider: Provider()) { entry in
             ODNoteWidgetView(entry: entry)
         }
-        .configurationDisplayName("OD Note")
+        .configurationDisplayName("Unity Note")
         .description("Tus pendientes. Toca el cuadrito para marcar una nota como hecha.")
         .supportedFamilies([.systemMedium, .systemLarge])
     }
@@ -112,7 +112,7 @@ struct ODNoteWidgetView: View {
             header
             if !entry.signedIn {
                 Spacer(minLength: 0)
-                Text("Abre OD Note e inicia sesión.")
+                Text("Abre Unity Note e inicia sesión.")
                     .font(Theme.font(15))
                     .foregroundStyle(Theme.dim)
                 Spacer(minLength: 0)
