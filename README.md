@@ -4,7 +4,7 @@ Agenda de trabajos de estudio: notas con servicio (Tema Completo, Mezcla, Mezcla
 
 - **App web:** `index.html` (GitHub Pages). Funciona en iPhone, iPad, Mac y Windows.
 - **Datos:** Supabase (proyecto `od-note`). Cada usuario ve solo sus tareas.
-- **App de iPhone con widget:** carpeta `ios/` (próximamente).
+- **App de iPhone/iPad con widget interactivo y avisos de entrega:** carpeta `ios/` (SwiftUI). Guía para instalarla: [`ios/GUIA.md`](ios/GUIA.md).
 
 ## Publicar la app web (una sola vez)
 1. En este repositorio: **Settings → Pages**.

@@ -54,7 +54,7 @@ enum API {
     }
 
     static func save(_ task: ODTask) async throws {
-        try await supabase.from("tasks").upsert(TaskRow(task)).execute()
+        try await supabase.from("tasks").upsert(TaskPayload(task)).execute()
     }
 
     static func delete(id: String) async throws {

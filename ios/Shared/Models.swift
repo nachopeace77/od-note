@@ -35,7 +35,13 @@ enum Work: String, CaseIterable, Identifiable, Codable {
 enum Prio: String, CaseIterable, Identifiable, Codable {
     case alta, media, baja
     var id: String { rawValue }
-    var name: String { rawValue.prefix(1).uppercased() + rawValue.dropFirst() }
+    var name: String {
+        switch self {
+        case .alta: "Alta"
+        case .media: "Media"
+        case .baja: "Baja"
+        }
+    }
     var rank: Int { switch self { case .alta: 0; case .media: 1; case .baja: 2 } }
     var color: Color {
         switch self {
@@ -156,7 +162,7 @@ struct ODTask: Codable, Identifiable, Hashable {
 }
 
 /// Lo que se envía al guardar (los vacíos se mandan como null para que se borren).
-struct TaskRow: Encodable {
+struct TaskPayload: Encodable {
     let task: ODTask
     init(_ t: ODTask) { task = t }
     enum CodingKeys: String, CodingKey { case id, text, work, steps, prio, due, done, done_at }

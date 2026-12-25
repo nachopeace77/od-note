@@ -196,10 +196,11 @@ final class AppModel {
         let settingChanges = ch.postgresChange(AnyAction.self, schema: "public", table: "settings")
         channel = ch
         try? await ch.subscribeWithError()
-        realtimeTask = Task { [weak self] in
+        let model = self
+        realtimeTask = Task {
             await withTaskGroup(of: Void.self) { group in
-                group.addTask { for await _ in taskChanges { await self?.refreshTasks() } }
-                group.addTask { for await _ in settingChanges { await self?.refreshSettings() } }
+                group.addTask { for await _ in taskChanges { await model.refreshTasks() } }
+                group.addTask { for await _ in settingChanges { await model.refreshSettings() } }
             }
         }
     }
