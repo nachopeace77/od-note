@@ -1,0 +1,456 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		18DCBCF314F0B9BBABDD0693 /* ODNoteWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 3529EDE45DAEEC7141E93EEF /* ODNoteWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		88E7D952CD364BEC3F97B9EA /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 00BD658F08E144A20FA99D01 /* Supabase */; };
+		9B10F56AE14245F2BC53F8B4 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = D2628B4F33CDC631C1FC42BE /* Supabase */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1A7EF04E5047296EE156F22F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 44C29EDB103A2872F519AD0C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3D9975706BE3087CA199F440;
+			remoteInfo = ODNoteWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		42451D370B188BC4ED2A312B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				18DCBCF314F0B9BBABDD0693 /* ODNoteWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		CEAAF344427537CA0D8F1DBD /* ODNote.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ODNote.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3529EDE45DAEEC7141E93EEF /* ODNoteWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ODNoteWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		67F6274E0AC0BD892F9B1EC0 /* ODNote */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ODNote;
+			sourceTree = "<group>";
+		};
+		B9EEAF6A16CA49F37DF57620 /* ODNoteWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ODNoteWidget;
+			sourceTree = "<group>";
+		};
+		E2AB7C65B21ED8CC1C3B642B /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B1DDB5BCD78876218BBF1849 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88E7D952CD364BEC3F97B9EA /* Supabase in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4279EF1C6BDA02D4FA6FCB0A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9B10F56AE14245F2BC53F8B4 /* Supabase in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DFCF28D0734569A6A693BC81 = {
+			isa = PBXGroup;
+			children = (
+				67F6274E0AC0BD892F9B1EC0 /* ODNote */,
+				B9EEAF6A16CA49F37DF57620 /* ODNoteWidget */,
+				E2AB7C65B21ED8CC1C3B642B /* Shared */,
+				49F38FE03598E4D63F4A0A87 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		49F38FE03598E4D63F4A0A87 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CEAAF344427537CA0D8F1DBD /* ODNote.app */,
+				3529EDE45DAEEC7141E93EEF /* ODNoteWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		890A10788493E3D572586E99 /* ODNote */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5F7C86228B190AA6F16FC438 /* Build configuration list for PBXNativeTarget "ODNote" */;
+			buildPhases = (
+				3C4107DBA05635D12C5B7C34 /* Sources */,
+				B1DDB5BCD78876218BBF1849 /* Frameworks */,
+				2D7C27C93EE399932C8A9A9A /* Resources */,
+				42451D370B188BC4ED2A312B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				FC089489555AEE7519548FF7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				67F6274E0AC0BD892F9B1EC0 /* ODNote */,
+				E2AB7C65B21ED8CC1C3B642B /* Shared */,
+			);
+			name = ODNote;
+			packageProductDependencies = (
+				00BD658F08E144A20FA99D01 /* Supabase */,
+			);
+			productName = ODNote;
+			productReference = CEAAF344427537CA0D8F1DBD /* ODNote.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3D9975706BE3087CA199F440 /* ODNoteWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 785A525712FFC907EA71D4D7 /* Build configuration list for PBXNativeTarget "ODNoteWidget" */;
+			buildPhases = (
+				F88A455AE8932F26830283B7 /* Sources */,
+				4279EF1C6BDA02D4FA6FCB0A /* Frameworks */,
+				8791659EFB47C3F1635DDFD4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B9EEAF6A16CA49F37DF57620 /* ODNoteWidget */,
+				E2AB7C65B21ED8CC1C3B642B /* Shared */,
+			);
+			name = ODNoteWidget;
+			packageProductDependencies = (
+				D2628B4F33CDC631C1FC42BE /* Supabase */,
+			);
+			productName = ODNoteWidget;
+			productReference = 3529EDE45DAEEC7141E93EEF /* ODNoteWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		44C29EDB103A2872F519AD0C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					890A10788493E3D572586E99 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					3D9975706BE3087CA199F440 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 5A8D0CFAADD7EFD6C44C0000 /* Build configuration list for PBXProject "ODNote" */;
+			developmentRegion = es;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				es,
+				Base,
+			);
+			mainGroup = DFCF28D0734569A6A693BC81;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				FF339D2D42E713AE3F90E7B6 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 49F38FE03598E4D63F4A0A87 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				890A10788493E3D572586E99 /* ODNote */,
+				3D9975706BE3087CA199F440 /* ODNoteWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2D7C27C93EE399932C8A9A9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8791659EFB47C3F1635DDFD4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3C4107DBA05635D12C5B7C34 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F88A455AE8932F26830283B7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		FC089489555AEE7519548FF7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3D9975706BE3087CA199F440 /* ODNoteWidget */;
+			targetProxy = 1A7EF04E5047296EE156F22F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		99BFAFF481C6E2585F7D0DE1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BASE_BUNDLE_ID = com.nachopeace77.odnote;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4E3F4E3431C7D01A332F5BE7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BASE_BUNDLE_ID = com.nachopeace77.odnote;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		ECCB0954FCA9F2005AEA0846 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/ODNote.entitlements;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/ODNote-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "OD Note";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BASE_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		EDC860E2D30B3A5C8823C026 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/ODNote.entitlements;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/ODNote-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "OD Note";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BASE_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		E2523DF869C463690E853798 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/ODNoteWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/ODNoteWidget-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "OD Note";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BASE_BUNDLE_ID).widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		DE3C6FF049B54AE8AE5CDD53 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/ODNoteWidget.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/ODNoteWidget-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "OD Note";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(BASE_BUNDLE_ID).widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5A8D0CFAADD7EFD6C44C0000 /* Build configuration list for PBXProject "ODNote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99BFAFF481C6E2585F7D0DE1 /* Debug */,
+				4E3F4E3431C7D01A332F5BE7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5F7C86228B190AA6F16FC438 /* Build configuration list for PBXNativeTarget "ODNote" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ECCB0954FCA9F2005AEA0846 /* Debug */,
+				EDC860E2D30B3A5C8823C026 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		785A525712FFC907EA71D4D7 /* Build configuration list for PBXNativeTarget "ODNoteWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E2523DF869C463690E853798 /* Debug */,
+				DE3C6FF049B54AE8AE5CDD53 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		FF339D2D42E713AE3F90E7B6 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.56.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		00BD658F08E144A20FA99D01 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FF339D2D42E713AE3F90E7B6 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+		D2628B4F33CDC631C1FC42BE /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FF339D2D42E713AE3F90E7B6 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 44C29EDB103A2872F519AD0C /* Project object */;
+}
